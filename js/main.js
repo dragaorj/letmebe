@@ -608,7 +608,7 @@ function buildScroll() {
   // desktop: a seção prende e o frasco dá zoom até a tela ficar branca, revelando a próxima parte
   ScrollTrigger.matchMedia({ '(min-width: 0px)': () => {   // zoom no frasco também no celular
     const z = gsap.timeline({ defaults: { ease: 'none' }, scrollTrigger: { trigger: '.pro', start: 'bottom bottom', end: '+=80%', pin: true, pinSpacing: true, scrub: 0.6, invalidateOnRefresh: true } })
-      .to('.pro__content', { autoAlpha: 0, duration: 0.25 }, 0)
+      .to('.pro__content', { autoAlpha: 0, duration: 0.12, ease: 'power1.in' }, 0.48)   // as informações e o botão só somem com o frasco já bem perto da tela
       .fromTo(B, { zoom: 1, zoomY: 0 }, { zoom: () => 9 / fitB().s, zoomY: () => -4.6 - fitB().y, duration: 1, ease: 'power2.in', immediateRender: false }, 0)
       .to('.pro__flash', { opacity: 1, duration: 0.22, ease: 'power1.in' }, 0.62)
       // a próxima parte nasce de dentro do branco, já no lugar
