@@ -11,7 +11,7 @@
   --grad:linear-gradient(135deg,#008575 0%,#3FA897 38%,#A7DED4 72%,#D1D5BB 100%);
   --ink:#404040; --ink-soft:#6B6B6B; --line:rgba(64,64,64,.14);
   --sky:#ECE1D1;
-  --f-display:"Playfair Display", Georgia, serif;
+  --f-display:"Marcellus SC", "Playfair Display", Georgia, serif;
   --f-text:"Montserrat", system-ui, sans-serif;
   --f-label:"Montserrat", system-ui, sans-serif;
   --glow:.75;
@@ -1715,3 +1715,6 @@ html:has(.header.is-compact) .mnav__a11y{display:block}
 .prow.is-hot .prow__n svg{transform:rotate(90deg) scale(1.25);fill:#E2CFA6}
 .plist li:has(> .prow.is-hot) .prow,.plist li:has(+ li > .prow.is-hot) .prow{border-bottom-color:transparent!important}
 .plist:has(> li:nth-child(2) > .prow.is-hot){border-top-color:transparent!important}
+
+/* Marcellus SC tem um peso só: sem negrito/itálico falsos */
+html{font-synthesis-weight:none;font-synthesis-style:none}

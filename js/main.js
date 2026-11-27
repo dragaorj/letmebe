@@ -980,7 +980,7 @@ toTop.addEventListener('click', () => window.__jumpTo(0));
     if (el.tagName === 'A') {
       const href = el.getAttribute('href') || '';
       if (href.startsWith('#')) return d.sec;
-      if (href.includes('letmebe.com.br')) return d.store;
+      if (href.includes('letmebe.store')) return d.store;
       if (href.includes('instagram.com')) return d.insta;
       if (href.includes('fyw.com.br')) return d.fyw;
       if (el.target === '_blank') return d.ext;
